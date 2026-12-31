@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#090809">
+<link rel="icon" id="identity" type="image/webp" href="data:image/webp;base64,@@logo@@"><title>UNNAMED · The Ashen Accord</title><style>@@style.css@@</style>
+</head>
+<body>
+<canvas id="world"></canvas>
+<svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="metal" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#f4ddba"/><stop offset=".44" stop-color="#fff8e9"/><stop offset=".95" stop-color="#b99f83"/></linearGradient>
+<filter id="etch" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".42" numOctaves="4" seed="13" result="grain"/><feColorMatrix in="grain" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 0 0 0 -.49" result="speck"/><feComposite in="SourceGraphic" in2="speck" operator="in"/></filter>
+<g id="wing" fill="currentColor" stroke="none"><path d="M-3 6Q-23 -19 -63 -18Q-56 -8 -36 -7L-43 -10Q-19 -10 -3 6M-4 8Q-19 -5 -52 -6Q-39 6 -22 3L-29 0Q-13 2 -4 8M-5 11Q-13 4 -34 5Q-26 13 -17 10L-20 8ZM-6 14L-23 14L-15 17Z"/></g>
+<symbol id="sigil" viewBox="-70 -36 140 76"><g fill="none" stroke="currentColor"><circle r="22" stroke-width=".7"/><circle r="19" stroke-width=".45" stroke-dasharray="16 3 2 3"/><path d="M0 -34L3 -9L0 34L-3 -9ZM-11 -5L0 -2L11 -5L0 0Z" fill="currentColor" stroke="none"/><path d="M0 -26L9 -7L0 21L-9 -7Z" stroke-width=".8"/><use href="#wing"/><use href="#wing" transform="scale(-1 1)"/></g></symbol></defs></svg>
+<div id="loading" hidden><img class="official" alt="UNNAMED — The Ashen Accord"><progress id="progress" aria-label="Loading" value="0" max="1"></progress></div>
+<section id="overture" aria-label="UNNAMED introduction" data-step="loading">
+ <canvas id="thresholdSky" aria-hidden="true"></canvas>
+ <div class="cinders" aria-hidden="true"></div>
+ <div class="preface">
+  <div id="primer">
+   <img class="official" id="arrivalMark" alt="UNNAMED — The Ashen Accord">
+   <div class="guidance" aria-label="Main controls">
+    <div class="guideLine" aria-hidden="true"><i></i><b></b><i></i></div>
+    <dl class="keymap desktopGuide">
+     <div><dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>Move</dd></div>
+     <div><dt><svg viewBox="0 0 24 32" role="img" aria-label="Mouse"><rect x="2.5" y="1.5" width="19" height="29" rx="9.5"/><path d="M12 2v8" stroke-width="2.3"/></svg></dt><dd>Look</dd></div>
+     <div><dt><svg viewBox="0 0 24 32" role="img" aria-label="Left mouse button"><rect x="2.5" y="1.5" width="19" height="29" rx="9.5"/><path d="M2.5 13h19M12 2v11"/><path d="M4.6 11Q4.6 5.3 10.2 4V11Z" fill="currentColor"/></svg></dt><dd>Attack</dd></div>
+     <div><dt><kbd>Space</kbd></dt><dd>Jump</dd></div>
+     <div><dt><kbd>C</kbd></dt><dd>Dodge</dd></div>
+     <div><dt><kbd>E</kbd></dt><dd>Interact</dd></div>
+    </dl>
+    <dl class="keymap mobileGuide">
+     <div><dt>Left stick</dt><dd>Move</dd></div><div><dt>Drag</dt><dd>Look</dd></div>
+     <div><dt>Strike</dt><dd>Attack</dd></div><div><dt>Use</dt><dd>Interact</dd></div>
+    </dl>
+   </div>
+  </div>
+  <article id="openingWords" hidden aria-labelledby="openingTitle" aria-live="polite">
+   <div class="guideLine" aria-hidden="true"><i></i><svg viewBox="0 0 140 76"><use width="140" height="76" href="#sigil"/></svg><i></i></div>
+   <h1 id="openingTitle">Before the Fall</h1>
+   <p>The Ashen Accord ended the war between Heaven and Hell. Its only law forbade love between angels and demons.</p>
+   <p>You were Seraveth, the angel sworn to guard the bridge between them.</p>
+   <p>Each dusk, you crossed it to see Nyra.</p>
+  </article>
+ </div>
+ <div class="arrivalActions">
+  <div id="measureLine"><progress id="arrivalBar" value="0" max="1" aria-label="Loading game"></progress></div>
+  <div class="actionSlot">
+   <span id="arrivalPercent" aria-hidden="true">0%</span>
+   <button id="advance" type="button" hidden disabled>
+    <span class="desktopGuide"><kbd>Enter</kbd> to continue</span><span class="mobileGuide">Tap to continue</span>
+   </button>
+  </div>
+ </div>
+</section>
+<main id="over" hidden>
+<div id="home">
+<img class="official" id="brand" alt="UNNAMED — The Ashen Accord">
+<script>@@logo.js@@</script>
+<nav id="mainnav"></nav>
+</div>
+<div id="sheet" hidden></div>
+<button class="corner" id="mute" aria-label="Toggle sound"><svg viewBox="0 0 24 24"><path d="M3 9L8 9L14 4V20L8 15H3Z"/><path id="volume" d="M17 8Q21 12 17 16M20 5Q26 12 20 19"/></svg><span id="soundlabel">Sound on</span></button>
+<button class="corner" id="screen" aria-label="Fullscreen"><svg viewBox="0 0 24 24"><path d="M3 9V3H9 M15 3H21V9 M21 15V21H15 M9 21H3V15"/></svg></button>
+</main>
+<div id="film" hidden><div id="framing"></div><div id="sceneTitle"></div><div id="skip">Space &nbsp; / &nbsp; Skip</div></div>
+<div id="hud" hidden>
+<div id="loadBar" hidden>Reloading</div>
+<aside id="book" hidden><button id="loreKey">Read the lore    [ L ]</button>
+<section id="reader" hidden><header><span>The Ashen Accord</span><span id="leafNo"></span></header>
+<article id="leaf"></article><div id="pageProgress"></div>
+<footer><button id="leafBack">‹ Previous</button><button id="leafAuto">Pause reading</button><button id="leafNext">Next ›</button></footer></section></aside><div id="compass"></div><div id="stash"></div><div id="prize"></div><div id="wheel" hidden></div><div id="combo"></div><div id="laurel" hidden></div>
+<div id="region"><span id="zone"></span><div id="mission"></div></div>
+<div id="boss" hidden><div id="lord"></div><div class="track"><b id="bosslife"></b></div><div id="tell"></div><div id="timer"><i></i></div></div>
+<div id="cross"><i></i></div><div id="mark"></div>
+<div id="chapter"></div>
+<div id="notice"></div><div id="action"></div>
+<div id="caption"></div>
+<div id="life"><svg><use href="#sigil"/></svg><div><div class="track"><b id="hp"></b></div><div class="track thin"><b id="st"></b></div><span id="score"></span></div></div>
+<div id="weapon"><div id="rack"></div><strong id="weaponName"></strong><span id="stock"></span></div>
+<div id="skills"></div><div id="guide"></div>
+<div id="touch"><div id="pad"><b></b></div><div id="buttons"><button data-k="KeyE">Use</button><button data-k="KeyG">Light</button><button data-k="KeyR">Reload</button><button data-k="KeyB">Zoom</button><button data-k="KeyQ">Pull</button><button data-k="KeyF">Fire</button><button data-k="Space">Jump</button><button data-k="KeyC">Dodge</button><button data-k="KeyZ">Strike</button><button data-k="next">Swap</button></div><button data-k="Escape">Ⅱ</button></div>
+</div>
+<section id="credits" aria-label="Credits" hidden><div id="roll"></div><button id="leaveRoll">Skip credits</button></section>
+<div id="last" hidden></div><div id="error"></div>
+<section id="graphicsHelp" hidden aria-labelledby="helpTitle">
+ <img id="helpMark" alt="UNNAMED — The Ashen Accord">
+ <h1 id="helpTitle">WebGL 2 is required</h1>
+ <p>Open the game in Chrome or Edge on a computer with graphics acceleration enabled. If you change that setting, restart your browser and open this link again.</p>
+ <button id="retryGraphics" type="button">Try again</button>
+</section>
+<script>@@arrival.js@@</script>
+<template id="engine"><script>@@core.js@@</script><script>@@wild.js@@</script><script>@@weather.js@@</script><script>@@render.js@@</script><script>@@places.js@@</script><script>@@fx.js@@</script><script>@@sculpt.js@@</script><script>@@rig.js@@</script><script>@@duel.js@@</script><script>@@play.js@@</script><script>@@view.js@@</script><script>@@arena.js@@</script><script>@@break.js@@</script><script>@@story.js@@</script><script>@@fieldrecordings.js@@</script><script>@@mixer.js@@</script><script>@@credits.js@@</script><script>@@direction.js@@</script><script>@@fall.js@@</script><script>@@tactics.js@@</script><script>@@physics.js@@</script><script>@@combat.js@@</script><script>@@chronicle.js@@</script><script>@@pilgrimage.js@@</script><script>@@trial.js@@</script><script>@@ruin.js@@</script><script>@@flow.js@@</script><script>@@laurels.js@@</script><script>@@game.js@@</script></template>
+<script>@@boot.js@@</script>
+</body></html>

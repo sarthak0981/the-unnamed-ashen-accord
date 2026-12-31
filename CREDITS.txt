@@ -1,0 +1,153 @@
+UNNAMED
+The Ashen Accord
+
+Created and Developed by
+SARTHAK SHARMA
+
+Story by
+SARTHAK SHARMA
+
+Code
+GPT-6.3 Astra
+
+Music
+Scott Buckley
+https://www.scottbuckley.com.au/
+
+All eleven recordings are credited to Scott Buckley.
+Released under CC-BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+MUSIC  /  STAGE 2
+
+01   Opening ACT_NYRA'S Execution.mp3 (edited)
+     Menu, exploration, the Vale, the Forge, and the prologue until
+     the execution. The source file had no title tag.
+     The filename identifies the recording.
+02   Omega (edited)
+     After the execution, through Seraveth's fall and the Pit.
+     A second excerpt plays in the Foundry and on the Climb.
+03   Resonance (edited)
+     The Jailer and combat in the Dead Gardens
+04   Song Of The Forge (edited)
+     Vorgath, the Smelter and combat in the Black Throne
+05   A Dragon's Lullaby (2023 Remaster) (edited)
+     Ilveth, Sister of Nyra
+06   Venom (edited)
+     Malkor, King of Hell
+07   Fate and Fortune (edited)
+     The Host of Heaven and combat in the Court
+08   Uprising (edited)
+     Exploration, the White City, and Auriel, the First Student
+09   Eyes In The Void (edited)
+     The Gods of the Accord
+10   Ignis (edited)
+     The last god, Unbound
+11   And Then We Rest (edited)
+     From the shockwave through the last memory and closing credits
+
+The eleven supplied recordings were edited into fifteen cues.
+Edits include excerpt selection, level changes, fades and overlapping
+loop points. The prologue and ending play as linear cues. The opening
+recording is credited by its original filename as its title is unknown.
+
+FIELD RECORDINGS AND SOUND EFFECTS  /  PIXABAY
+
+The original contributors and source pages are listed below.
+Pixabay Content License
+https://pixabay.com/service/license-summary/
+
+These sounds were edited for the game, including cuts, fades, equalization,
+level matching, spatial processing, pitch variation and ambience loops.
+Scott Buckley's music licence applies to the score only.
+
+ENVIRONMENTS
+
+Cavewind Ambience by Alex_Jauk
+https://pixabay.com/sound-effects/nature-cavewind-ambience-271124/
+
+Crackling Fire Sound by storegraphic
+https://pixabay.com/sound-effects/nature-crackling-fire-sound-307025/
+
+Wind and Birds in the Forest by Eryliaa
+https://pixabay.com/sound-effects/nature-wind-and-birds-in-the-forest-364356/
+
+howling wind by Liecio
+https://pixabay.com/sound-effects/howling-wind-109590/
+
+Industrial Machinery Ambience by Alex_Jauk
+https://pixabay.com/sound-effects/technology-industrial-machinery-ambience-201118/
+
+FOOTSTEPS
+
+073303_Footsteps on Stone by freesound_community
+https://pixabay.com/sound-effects/film-special-effects-073303-footsteps-on-stone-39947/
+
+Walking on grass (quickly) by freesound_community
+https://pixabay.com/sound-effects/film-special-effects-walking-on-grass-quickly-65803/
+
+Walking On A Wooden Floor by freesound_community
+https://pixabay.com/sound-effects/household-walking-on-a-wooden-floor-32056/
+
+Metal Steps by freesound_community
+https://pixabay.com/sound-effects/film-special-effects-metal-steps-75081/
+
+Water Footsteps 1 by EAGLAXLE
+https://pixabay.com/sound-effects/water-footsteps-1-455121/
+
+Walking on Gravel (Footsteps) by TanwerAman
+https://pixabay.com/sound-effects/film-special-effects-walking-on-gravel-footsteps-238057/
+
+WEAPONS AND IMPACTS
+
+Chains Rattling by freesound_community
+https://pixabay.com/sound-effects/film-special-effects-chains-rattling-104795/
+
+Rifle Gunshot by freesound_community
+https://pixabay.com/sound-effects/film-special-effects-rifle-gunshot-99749/
+
+Shotgun Blast by Universfield
+https://pixabay.com/sound-effects/film-special-effects-shotgun-blast-352038/
+
+Sword Slash and Swing by DavidDumaisAudio
+https://pixabay.com/sound-effects/film-special-effects-sword-slash-and-swing-185432/
+
+Punch 5 by floraphonic
+https://pixabay.com/sound-effects/film-special-effects-punch-5-166698/
+
+Armor Impact from Sword by DRAGON-STUDIO
+https://pixabay.com/sound-effects/film-special-effects-armor-impact-from-sword-393843/
+
+CREATURES AND VOICES
+
+Monster roar PS OO6 by AudioPapkin
+https://pixabay.com/sound-effects/horror-monster-roar-ps-oo6-306402/
+
+Monster Growl by Universfield
+https://pixabay.com/sound-effects/horror-monster-growl-140377/
+
+Sound Effect #001 - Monster - Injured monster grunting by Senhor_A
+https://pixabay.com/sound-effects/horror-sound-effect-001-monster-injured-monster-grunting-205076/
+
+Dragon shout (roar) by freesound_community
+https://pixabay.com/sound-effects/horror-dragon-shout-roar-98277/
+
+(Male) Grunts and Yells by freesound_community
+https://pixabay.com/sound-effects/people-male-grunts-and-yells-65945/
+
+Dark Witch Growl Sound Effect - Angry Female Snarl by AlesiaDavina
+https://pixabay.com/sound-effects/horror-dark-witch-growl-sound-effect-angry-female-snarl-553606/
+
+Angel Wings Opening01 by 33446737
+https://pixabay.com/sound-effects/film-special-effects-angel-wings-opening01-177180/
+
+CINEMATIC ACCENTS
+
+earth rumble by freesound_community
+https://pixabay.com/sound-effects/nature-earth-rumble-6953/
+
+200817 Thunder, pretty close crack 4pm by freesound_community
+https://pixabay.com/sound-effects/nature-200817-thunder-pretty-close-crack-4pm-62574/
+
+Thank you for playing
+

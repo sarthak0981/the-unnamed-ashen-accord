@@ -1,0 +1,1 @@
+for(const mark of document.querySelectorAll('.official'))mark.src=document.getElementById('identity').href;

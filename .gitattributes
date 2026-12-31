@@ -1,0 +1,6 @@
+* text=auto eol=lf
+index.html -text -diff linguist-generated=true
+src/fieldrecordings.js -text -diff linguist-generated=true
+CREDITS.txt -text
+*.mp3 binary
+*.webp binary
